@@ -77,6 +77,25 @@ This is a target range, not a guaranteed salary.
 -   Data Quality Engineer
 -   Data Warehouse Developer
 
+
+Role	Priority	Estimated Salary (LPA)	Why
+ETL Developer	Very High	₹7–11 LPA	Direct connection to data processing and transformation
+SQL Developer	Very High	₹7–10 LPA	Builds on your existing SQL exposure
+Data Operations Engineer	High	₹6–9 LPA	Uses your data quality and delivery experience
+Python Automation Developer	High	₹7–11 LPA	Opportunity to automate data-processing workflows
+Junior Data Engineer	High	₹7–11 LPA	Direct transition target, subject to technical readiness
+Data Quality Engineer	High	₹6–9 LPA	Strong connection to validation and data integrity
+BI Developer	Medium	₹6–10 LPA	Requires additional reporting and visualisation skills
+Azure Data Engineer	Later	₹10–15 LPA	Requires stronger cloud and pipeline experience
+
+Salary Target Strategy
+Target	Expected CTC
+Minimum consideration	₹7–8 LPA
+Realistic initial target	₹10–12 LPA
+Stretch target	₹12–15 LPA
+Long-term ambition	₹14–18+ LPA
+
+
 Your existing data processing and validation experience can help here.
 
 ### Transition 2 --- Entry-level Data Engineering
